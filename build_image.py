@@ -26,82 +26,84 @@ SANS = "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf"
 
 DATE_LINE = "Saturday, 5 December 2026"
 SUBTITLE = "WORLD NEWS — ONE DAY IN ONE IMAGE"
-STRIP = "38 DATED REPORTS  •  MARKETS  •  WAR  •  ELECTIONS  •  CHESS"
+STRIP = "40 DATED REPORTS  •  MARKETS  •  WAR  •  ELECTIONS  •  DISASTER"
 
 LEAD = {
     "kicker": "MARKETS — CRYPTO ROUT",
-    "headline": "Bitcoin crashes through $50,000",
+    "headline": "Bitcoin sinks to $40,800",
     "facts": [
-        "BTC fell to $45,256 in early 5 Dec trading, down 14.5% on the day — its first break below $50,000 since August 2024.",
-        "The rout capped a brutal week: over $1bn liquidated on 3 Dec and a record $4bn in realised losses, as NSA encryption warnings rattled holders.",
-        "Crypto fear hit a record low with Bitcoin ~60% below October 2025's ~$126,000 high, while the AI-stock selloff spread.",
+        "BTC plunged to $40,811 on Saturday, its lowest since January 2024, then closed at $43,079 — the lowest close since February 2024.",
+        "$1.92bn in crypto positions liquidated Saturday after a record $3.76bn Friday; realised losses hit a record $4bn on 3 Dec amid NSA encryption warnings.",
+        "Down about 64% from October 2025's ~$126,000 high and 27.7% in December alone; Sunday trade steadied near $45,000.",
     ],
     "chart_title": "BTC/USD — late Nov to 5 Dec",
     "chart": [("30 Nov", 60473), ("2 Dec", 58935), ("3 Dec", 52853),
-              ("4 Dec", 52190), ("5 Dec*", 45256)],
-    "chart_note": "*5 Dec early UTC. Dashed line: $50,000.",
+              ("4 Dec", 45500), ("5 Dec", 43079)],
+    "chart_note": "5 Dec close; intraday low $40,811. Dashed: $50,000.",
 }
 
 CARDS = [
     {"tag": "WAR", "place": "KYIV, UKRAINE", "color": ACCENT,
-     "headline": "25 dead as strikes hit capital",
-     "fact": "Strikes damaged Germany's Kyiv embassy; Berlin summoned Moscow's envoy. UN: most intense attacks since 2022.",
-     "dateline": "Reported 5 Dec"},
-    {"tag": "RUSSIA", "place": "SAROV", "color": NAVY,
-     "headline": "Blast kills 5 at nuclear arms centre",
-     "fact": "Gunpowder detonated in conventional-munitions work 250 miles east of Moscow. Radiation normal, fire contained.",
-     "dateline": "Blast Thu eve · reported 5 Dec"},
+     "headline": "12 killed as Russia strikes Kyiv, Dnipro",
+     "fact": "Kyiv: 2 dead, 17 hurt. Ballistic missiles hit the capital and Kaniv hydro plant; all 25 cruise missiles downed, 123 drones launched.",
+     "dateline": "Night of 4–5 Dec"},
+    {"tag": "DISASTER", "place": "FUDING, CHINA", "color": (200, 110, 20),
+     "headline": "Tunnel inferno kills 26 bus passengers",
+     "fact": "Truck tyre fire trapped 58 vehicles in the Jikeng Tunnel; 22 dead at the scene, 4 in hospital, 10 injured. Five detained.",
+     "dateline": "Night 4–5 Dec; toll Sat"},
     {"tag": "ELECTION", "place": "BANJUL, GAMBIA", "color": GOLD,
-     "headline": "Gambia votes: Barrow seeks third term",
-     "fact": "1,146,474 voters, 1,773 stations, marble ballots, no runoff. Darboe and Bensouda challenge.",
-     "dateline": "Polls 5 Dec, 08:00–17:00 GMT"},
+     "headline": "Barrow closes in on third term",
+     "fact": "49.9% (164,694) vs Darboe 27.9% with 64% counted Sun 10:00 GMT. 1.15m voters, marble ballots, no runoff.",
+     "dateline": "Voted Sat; count Sun"},
+    {"tag": "EXECUTION", "place": "FORT HOOD, TEXAS", "color": NAVY,
+     "headline": "Hasan executed by firing squad",
+     "fact": "First US military execution since 1961, first firing squad since WWII. Dead 13:17 CT; Supreme Court rejected the last stay.",
+     "dateline": "Sat 5 Dec"},
     {"tag": "ECONOMY", "place": "NEW DELHI", "color": (30, 110, 70),
      "headline": "India hikes rates 50bp to 6.00%",
-     "fact": "Biggest rise since Sep 2022 vs 6.09% inflation; FY27 growth forecast lifted to 7.5%.",
+     "fact": "Biggest rise since Sep 2022 (5–1 vote) vs 6.09% inflation; FY27 growth forecast lifted to 7.5%.",
      "dateline": "In force 5 Dec"},
-    {"tag": "CHESS", "place": "GENEVA", "color": (90, 60, 140),
-     "headline": "Sindarov still leads Gukesh 5.5–3.5",
-     "fact": "Game 9 drew in 41 moves after a time scramble. Five games left; play resumes Sunday.",
-     "dateline": "Rest day Sat 5 Dec"},
 ]
 
 WIRE = [
-    ("HORMUZ", "Iran says 3 tankers hit mines; 2 turn back. Unverified."),
-    ("WASHINGTON", "US downs 2nd Iranian mine drone in 5 days; 163 ships turned back."),
-    ("GAZA", "Storms flood camps; 20,000+ tents hit, sites declared disaster areas."),
-    ("BEIRUT", "Grenade attack injures soldiers amid Hezbollah protests."),
+    ("HORMUZ", "IRGC claims 5 tankers exploded Sat eve + US vessel seized. Unverified."),
+    ("HORMUZ", "US F-16 crashes near strait Fri night; pilot rescued by drone; Pentagon suspects Iranian missile."),
+    ("WASHINGTON", "CENTCOM: 2nd Iranian mine drone destroyed in a week; lanes clear."),
+    ("GAZA", "Third storm floods 11,130 more tents Sat; 103,630 hit since 7 Nov, 220,000 affected."),
+    ("ZAPORIZHZHIA", "IAEA-brokered truce restores plant power Sat 17:46 after 28th blackout."),
+    ("BRUSSELS", "EU pays Ukraine €1.79bn for drones, ammo and SAMP/T air defence."),
+    ("PARIS", "Allies meet to tighten Russia “shadow fleet” sanctions."),
+    ("LUGANO", "OSCE ends ministerial without 2027 chair; Norway floated."),
+    ("VIENNA", "Austria to extend conscription 6→9 months from 2027."),
+    ("SAROV", "IAEA told blast was non-nuclear explosives accident; radiation normal; 5 dead."),
+    ("MOSCOW", "Russia says “massive strike” hit military-industrial sites in Kyiv, Cherkasy."),
+    ("KYIV", "US EUCOM chief visits Kyiv for security-guarantee talks."),
     ("NEW YORK", "Nvidia −7.8% to $138.81; Nasdaq −2.37% to 24,186.78."),
     ("NEW YORK", "OpenAI revenue stalls ~$50bn, ~20% below target (WSJ)."),
-    ("NEW DELHI", "Women's reservation + delimitation bills pass, 177 in favour."),
-    ("KUNO", "Cheetah births 4 cubs; India's total reaches 66."),
-    ("NAGPUR", "4 tigers found dead in sanctuary; poisoning suspected."),
-    ("BEIJING", "Kim ends state visit; first by N. Korean leader since 1982."),
-    ("BRUSSELS", "EU sends €1.79bn to Ukraine for drones & air defence."),
-    ("PARIS", "~40 nations meet on Russian “shadow fleet” sanctions."),
-    ("KYIV", "Ukraine hits Stavropol plant; Kherson & Odesa lose power, heat."),
-    ("ZAPORIZHZHIA", "Russia proposes 5 Dec ceasefire to fix plant power line."),
-    ("FORT HOOD", "Court clears Hasan firing-squad execution Sat 1pm CT."),
-    ("WASHINGTON", "Funding expires 11 Dec; Senate races to avert shutdown."),
-    ("WASHINGTON", "Tougher stock-trading ban filed for officials & justices."),
-    ("VANDENBERG", "Falcon 9 to launch NROL-132 Sat 11:48am–2:48pm PT."),
-    ("DHAKA", "ADB approves $350m education package for Bangladesh."),
-    ("HORN OF AFRICA", "UN seeks $2.8bn to fight hunger and famine risk."),
-    ("GENEVA", "WMO: powerful El Niño may persist into 2027."),
-    ("PARIS", "Macron: don't cut youth hiring over AI."),
-    ("VIENNA", "Austria to extend conscription from 6 to 9 months."),
-    ("LUGANO", "OSCE ends without deal on 2027 chair."),
-    ("BALI", "Prabowo pitches $50bn smart cities; $194bn pipeline."),
-    ("PAPUA", "38+ killed, 9,172 displaced; Amnesty seeks probe."),
-    ("LAGOS", "Hakimi retains CAF Player of the Year award."),
-    ("PRETORIA", "122 bodies found at funeral-linked sites."),
-    ("BOLOGNA", "Bologna 1–0 Roma; Bayern 1–0 Paderborn."),
-    ("TOULOUSE", "PSG 2–0; Galatasaray 3–2; Al Nassr 1–0."),
-    ("DAMASCUS", "Syria refuses Assad-era debts to Russia, Iran."),
-    ("TOKYO", "Japan plans homegrown atomic-clock network."),
+    ("NEW YORK", "Nvidia delays SEC filing over control weaknesses; −2% after hours."),
+    ("WASHINGTON", "Funding expires 11 Dec; Senate tees up stopgap + defence bill."),
+    ("WASHINGTON", "Trump: Putin not expected at Miami G20 (14–15 Dec); Xi meeting looms."),
+    ("CALIFORNIA", "Hegseth keynotes Reagan Defense Forum Sat, minutes after Hasan confirmed dead."),
+    ("FORT HOOD", "Army filmed the firing-squad execution “for archival purposes”."),
+    ("VANDENBERG", "Falcon 9 launches NROL-132 spy satellites Sat 21:00 UTC; booster lands, 21st flight."),
+    ("GENEVA", "Chess: Sindarov leads Gukesh 5.5–3.5; Game 10 Sunday, 2 pts from 5 needed."),
+    ("GENEVA", "WMO: record El Niño, strongest since 1950, to last into 2027."),
+    ("PAPUA", "Unrest toll 64 dead, 11,111 displaced; Wamena cleanup begins Sat."),
+    ("BALI", "Prabowo pitches $194bn project pipeline; $50bn for five smart cities."),
+    ("KUNO", "Botswana cheetah bears 4 cubs; India's cheetahs reach 66."),
+    ("NAGPUR", "Probe ordered after 4 tigers found dead in sanctuary in two days."),
+    ("NEW DELHI", "Gagan Narang takes over as Indian Olympic Association president unopposed."),
+    ("TOKYO", "Nikkei −2.6% Fri as crypto crash revives AI fears; SoftBank −8%."),
+    ("BEIJING", "Kim home after first China state visit since 1982; Xi pledges firm support."),
+    ("LONDON", "Chelsea 3–0 ten-man Liverpool; Brentford 1–1 Man City; Man Utd 3–1 Coventry."),
+    ("BIRMINGHAM", "Villa 3–3 Palace thriller; Leeds beat Ipswich 2–1."),
+    ("BARCELONA", "Barça 4–1 Celta; Raphinha's 100th club goal; nine points clear."),
+    ("FROSINONE", "Inter recover from 4–1 down to draw 4–4; Napoli lose 0–1 to Lecce."),
+    ("LAGOS", "CAF publishes voting: Hakimi 535 pts, 307 clear of Mané."),
 ]
 
-FOOTER = ("All items happened or were first reported on 5 December 2026 (late 4 Dec developments first reported 5 Dec included). "
-          "Sources: Reuters, WSJ, CNN, CoinDesk, PANews, Chess.com, European Commission, UN agencies, national reports.")
+FOOTER = ("All items happened or were first reported on 5 December 2026 (late 4 Dec developments first reported 5 Dec included); "
+          "Sunday 6 Dec count and price updates to Saturday stories are marked as such. Sources: Reuters, AP, CNN, WSJ, Xinhua, IAEA, European Commission, CoinMarketCap, FIDE, national reports.")
 
 
 def font(path, size):
@@ -135,7 +137,7 @@ def draw_chart(draw, x, y, w, h):
     draw.text((x + pad, y + 8), LEAD["chart_title"], font=font(SANS_B, 13), fill=NAVY)
     pts = LEAD["chart"]
     vals = [v for _, v in pts]
-    lo, hi = 40000, 64000
+    lo, hi = 38000, 64000
     cx0, cy0 = x + pad + 6, y + 36
     cx1, cy1 = x + w - pad - 4, y + h - 44
     # $50k dashed line
@@ -158,7 +160,7 @@ def draw_chart(draw, x, y, w, h):
         lx2 = min(max(px - lw / 2, x + pad), x + w - pad - lw)
         draw.text((lx2, cy1 + 6), label, font=font(SANS, 11), fill=MUTED)
     lx, ly = coords[-1]
-    draw.text((lx - 72, ly + 8), "$45,256", font=font(SANS_B, 15), fill=ACCENT)
+    draw.text((lx - 72, ly + 8), "$43,079", font=font(SANS_B, 15), fill=ACCENT)
     draw.text((x + pad, y + h - 18), LEAD["chart_note"], font=font(SANS, 10), fill=MUTED)
 
 
@@ -226,7 +228,7 @@ def main():
 
     # Wire: 3 columns
     y += 9
-    d.text((x0, y), "THE WIRE — 32 MORE DATED REPORTS", font=font(SANS_B, 15), fill=NAVY)
+    d.text((x0, y), "THE WIRE — 34 MORE DATED REPORTS", font=font(SANS_B, 15), fill=NAVY)
     y += 21
     cols = 3
     col_gap = 18

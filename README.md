@@ -6,12 +6,12 @@ the world news of Saturday, 5 December 2026.
 ## What is in the image
 
 - Masthead naming the day: Saturday, 5 December 2026.
-- Lead story: Bitcoin's crash through $50,000, with a price chart.
-- Five story cards: Kyiv strikes, the Sarov blast, Gambia's presidential vote,
-  India's rate hike, and the World Chess Championship.
-- A dense wire of 32 one-line dated reports from every region.
+- Lead story: "Bitcoin sinks to $40,800", with a price chart.
+- Five story cards: Kyiv strikes, the Fujian tunnel fire, Gambia's presidential
+  vote, the Hasan execution, and India's rate hike.
+- A dense wire of 34 one-line dated reports from every region.
 
-Total: 38 dated items (1 lead + 5 cards + 32 wire).
+Total: 40 dated items (1 lead + 5 cards + 34 wire).
 
 ## How it runs
 
